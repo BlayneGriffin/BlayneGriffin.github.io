@@ -21,29 +21,30 @@ body {
 }
 
 /* EDIT: Set each page's header image and page background here. Image paths are relative to this CSS file. */
+/* NOTE: Filenames are case-sensitive on GitHub Pages (Linux). Match the real file exactly: IMG_5890.JPG */
 .home-page {
   --page-background: #fff;
   --header-color: #111a2b;
-  --header-image: url("images/IMG_5890.jpg");
+  --header-image: url("images/IMG_5890.JPG");
   --header-overlay: linear-gradient(90deg, rgb(9 17 30 / 88%), rgb(9 17 30 / 42%));
 }
 
 .publications-page {
   --page-background: #fff;
   --header-color: #17263a;
-  --header-image: url("images/IMG_5890.jpg");
+  --header-image: url("images/IMG_5890.JPG");
 }
 
 .gallery-page {
   --page-background: #fff;
   --header-color: #17263a;
-  --header-image: url("images/IMG_5890.jpg");
+  --header-image: url("images/IMG_5890.JPG");
 }
 
 .cv-page {
   --page-background: #fff;
   --header-color: #17263a;
-  --header-image: url("images/IMG_5890.jpg");
+  --header-image: url("images/IMG_5890.JPG");
 }
 
 a {
